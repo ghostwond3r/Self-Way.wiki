@@ -1,2 +1,2 @@
-# Welcome to the Self-Way wiki!
+Welcome to the Self-Way wiki!
 
