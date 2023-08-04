@@ -28,13 +28,3 @@ chmod +x install.sh
 > To avoid to having to watch the screen the whole time, turn off the screen saver. To do this go in the Kali menu and search for "power management" then turn it all off.
 
 > Make a reboot when its finish by typing `reboot` in the terminal and press `ENTER`
-<br>
-
-## Optional features - Install Glow
-Install `glow` if you want to be able to access the Guide through the command line directly. You can also use your browser, or open it with any editor, it's up to you.
-```
-go install github.com/charmbracelet/glow@latest
-git clone https://github.com/charmbracelet/glow.git
-cd glow
-go build
-```
